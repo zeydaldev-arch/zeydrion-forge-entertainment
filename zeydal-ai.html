@@ -1,12 +1,75 @@
-
 <!DOCTYPE html>
 <html lang="tr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ZEYDAL AI — Yapay zekâ ve akıllı yazılım teknolojileri.">
+  <meta name="description" content="ZEYDAL AI — ZEYDRION FORGE ENTERTAINMENT bünyesinde geliştirilen yapay zekâ sistemi.">
+  <meta name="theme-color" content="#050b18">
   <title>ZEYDAL AI | ZEYDRION FORGE</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .zeydal-access {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 28px;
+    }
+    .zeydal-access .secondary-button {
+      display: inline-block;
+      padding: 12px 24px;
+      color: #c4d0df;
+      border: 1px solid rgba(67,143,255,.55);
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: .3s ease;
+    }
+    .zeydal-access .secondary-button:hover {
+      color: #fff;
+      border-color: #438fff;
+      background: rgba(67,143,255,.12);
+      transform: translateY(-2px);
+    }
+    .zeydal-live {
+      padding: 85px 5%;
+      background: #071225;
+      text-align: center;
+    }
+    .zeydal-live-intro {
+      max-width: 760px;
+      margin: 0 auto 28px;
+      color: #c4d0df;
+    }
+    .zeydal-frame-wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      overflow: hidden;
+      border: 1px solid rgba(67,143,255,.38);
+      border-radius: 14px;
+      background: #050b18;
+      box-shadow: 0 18px 55px rgba(0,0,0,.28);
+    }
+    .zeydal-frame {
+      display: block;
+      width: 100%;
+      height: min(900px, 82vh);
+      min-height: 680px;
+      border: 0;
+      background: #050b18;
+    }
+    .zeydal-frame-note {
+      max-width: 850px;
+      margin: 18px auto 0;
+      color: #91a0b8;
+      font-size: 13px;
+    }
+    @media (max-width: 700px) {
+      .zeydal-live { padding: 65px 4%; }
+      .zeydal-frame { height: 78vh; min-height: 620px; }
+      .zeydal-access { flex-direction: column; align-items: stretch; }
+    }
+  </style>
 </head>
 <body>
 
@@ -20,6 +83,7 @@
       <a href="index.html">Ana Sayfa</a>
       <a href="#about">Hakkımızda</a>
       <a href="#vision">Vizyonumuz</a>
+      <a href="#zeydal-live">ZEYDAL AI'yi Kullan</a>
       <a href="partnership.html">İş Birliği</a>
       <a href="#contact">İletişim</a>
     </nav>
@@ -28,26 +92,21 @@
   <main>
     <section class="hero">
       <p class="eyebrow">ARTIFICIAL INTELLIGENCE</p>
-
       <h1>ZEYDAL AI</h1>
-
       <p class="hero-description">
         Yapay zekânın gücüyle geleceğin dijital
         dünyasını şekillendiriyoruz.
       </p>
-
-      <a class="primary-button" href="#about">
-        ZEYDAL AI'yi Keşfet
-      </a>
-
+      <div class="zeydal-access">
+        <a class="primary-button" href="#zeydal-live">Web Sitesinde Kullan</a>
+        <a class="secondary-button" href="https://zeydaldev-arch.github.io/zeydal-ai/" target="_blank" rel="noopener noreferrer">Bağımsız Uygulamayı Aç ↗</a>
+      </div>
       <p class="slogan">Intelligence for the Future.</p>
     </section>
 
     <section class="section about" id="about">
       <p class="eyebrow">HAKKIMIZDA</p>
-
       <h2>Akıllı Teknolojiler, Yeni Olanaklar</h2>
-
       <p>
         ZEYDAL AI, ZEYDRION FORGE ENTERTAINMENT
         bünyesinde geliştirilen yapay zekâ ve yazılım
@@ -59,49 +118,57 @@
 
     <section class="section brands" id="vision">
       <p class="eyebrow">GELİŞTİRME ALANLARIMIZ</p>
-
       <h2>Geleceğe Odaklanıyoruz</h2>
-
       <div class="brand-container">
-
         <article class="brand-card">
           <h3>Yapay Zekâ</h3>
-          <p>
-            Akıllı sistemler ve yapay zekâ destekli
-            uygulamalar geliştirme.
-          </p>
+          <p>Akıllı sistemler ve yapay zekâ destekli uygulamalar geliştirme.</p>
           <span>ARTIFICIAL INTELLIGENCE</span>
         </article>
-
         <article class="brand-card">
           <h3>Yazılım</h3>
-          <p>
-            Günlük yaşam ve iş süreçleri için
-            yenilikçi yazılım çözümleri.
-          </p>
+          <p>Günlük yaşam ve iş süreçleri için yenilikçi yazılım çözümleri.</p>
           <span>SOFTWARE DEVELOPMENT</span>
         </article>
-
         <article class="brand-card">
           <h3>Gelecek Teknolojileri</h3>
-          <p>
-            Yeni nesil dijital teknolojiler ve
-            araştırma odaklı projeler.
-          </p>
+          <p>Yeni nesil dijital teknolojiler ve araştırma odaklı projeler.</p>
           <span>FUTURE TECHNOLOGY</span>
         </article>
-
       </div>
+    </section>
+
+    <section class="zeydal-live" id="zeydal-live">
+      <p class="eyebrow">ZEYDAL AI — LIVE</p>
+      <h2>ZEYDAL AI ile Sohbete Başla</h2>
+      <p class="zeydal-live-intro">
+        ZEYDAL AI uygulamasını şirket web sitesi içinden kullanabilir
+        veya bağımsız uygulama olarak ayrı bir sekmede açabilirsin.
+      </p>
+      <div class="zeydal-access" style="margin-bottom:24px">
+        <a class="primary-button" href="https://zeydaldev-arch.github.io/zeydal-ai/" target="_blank" rel="noopener noreferrer">Bağımsız Uygulamayı Aç ↗</a>
+      </div>
+      <div class="zeydal-frame-wrap">
+        <iframe
+          class="zeydal-frame"
+          src="https://zeydaldev-arch.github.io/zeydal-ai/"
+          title="ZEYDAL AI sohbet uygulaması"
+          loading="lazy"
+          allow="microphone; geolocation; clipboard-read; clipboard-write"
+          referrerpolicy="strict-origin-when-cross-origin">
+        </iframe>
+      </div>
+      <p class="zeydal-frame-note">
+        Sohbet ekranı görüntülenmezse veya tarayıcı gömülü kullanımı engellerse
+        “Bağımsız Uygulamayı Aç” bağlantısını kullan. Mikrofon ve konum özellikleri
+        tarayıcı izinlerine tabidir.
+      </p>
     </section>
 
     <section class="section contact" id="contact">
       <p class="eyebrow">İLETİŞİM</p>
-
       <h2>Birlikte Geleceği Geliştirelim</h2>
-
-      <a href="mailto:zeydal.dev@gmail.com">
-        zeydal.dev@gmail.com
-      </a>
+      <a href="mailto:zeydal.dev@gmail.com">zeydal.dev@gmail.com</a>
     </section>
   </main>
 
@@ -113,4 +180,3 @@
 
 </body>
 </html>
-
