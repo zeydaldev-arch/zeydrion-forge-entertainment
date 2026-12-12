@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JARVIS — ZEYDRION Akıllı Asistan Sistemi. ZEYDRION FORGE ENTERTAINMENT tarafından geliştirilen akıllı asistan.">
+  <meta name="theme-color" content="#050b18">
+  <title>JARVIS | ZEYDRION Akıllı Asistan Sistemi</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .jarvis-access {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 28px;
+    }
+    .jarvis-access .secondary-button {
+      display: inline-block;
+      padding: 12px 24px;
+      color: #c4d0df;
+      border: 1px solid rgba(67,143,255,.55);
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: .3s ease;
+    }
+    .jarvis-access .secondary-button:hover {
+      color: #fff;
+      border-color: #438fff;
+      background: rgba(67,143,255,.12);
+      transform: translateY(-2px);
+    }
+    .jarvis-live {
+      padding: 85px 5%;
+      background: #071225;
+      text-align: center;
+    }
+    .jarvis-live-intro {
+      max-width: 760px;
+      margin: 0 auto 28px;
+      color: #c4d0df;
+    }
+    .jarvis-frame-wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      overflow: hidden;
+      border: 1px solid rgba(67,143,255,.38);
+      border-radius: 14px;
+      background: #050b18;
+      box-shadow: 0 18px 55px rgba(0,0,0,.28);
+    }
+    .jarvis-frame {
+      display: block;
+      width: 100%;
+      height: min(900px, 82vh);
+      min-height: 680px;
+      border: 0;
+      background: #050b18;
+    }
+    .jarvis-frame-note {
+      max-width: 850px;
+      margin: 18px auto 0;
+      color: #91a0b8;
+      font-size: 13px;
+    }
+    @media (max-width: 700px) {
+      .jarvis-live { padding: 65px 4%; }
+      .jarvis-frame { height: 78vh; min-height: 620px; }
+      .jarvis-access { flex-direction: column; align-items: stretch; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <a class="logo" href="index.html">
+      <span class="logo-symbol">Z</span>
+      <span>ZEYDRION</span>
+    </a>
+    <nav class="navigation">
+      <a href="index.html">Ana Sayfa</a>
+      <a href="#about">Hakkında</a>
+      <a href="#capabilities">Yetenekler</a>
+      <a href="#jarvis-live">JARVIS'i Kullan</a>
+      <a href="partnership.html">İş Birliği</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">ZEYDRION INTELLIGENT ASSISTANT SYSTEM</p>
+      <h1>JARVIS</h1>
+      <p class="hero-description">
+        Just-in-time Adaptive Reasoning &amp; Virtual Intelligence System
+      </p>
+      <p class="hero-description">
+        Anlık Uyarlanabilir Akıl Yürütme ve Sanal Zekâ Sistemi
+      </p>
+      <div class="jarvis-access">
+        <a class="primary-button" href="#jarvis-live">Web Sitesinde Kullan</a>
+        <a class="secondary-button" href="https://zeydaldev-arch.github.io/zeydrion-jarvis/" target="_blank" rel="noopener noreferrer">Bağımsız Uygulamayı Aç ↗</a>
+      </div>
+      <p class="slogan">ZEYDRION Akıllı Asistan Sistemi</p>
+    </section>
+
+    <section class="section about" id="about">
+      <p class="eyebrow">JARVIS HAKKINDA</p>
+      <h2>Günlük İşler İçin Akıllı Asistan</h2>
+      <p>
+        JARVIS, ZEYDRION FORGE ENTERTAINMENT bünyesinde geliştirilen
+        akıllı asistan sistemidir. Sesli etkileşim, bilgiye erişim ve
+        desteklenen dijital görevleri tek bir arayüzde bir araya getirmeyi hedefler.
+      </p>
+    </section>
+
+    <section class="section brands" id="capabilities">
+      <p class="eyebrow">SİSTEM YETENEKLERİ</p>
+      <h2>Akıllı Yardımcı Teknolojiler</h2>
+      <div class="brand-container">
+        <article class="brand-card">
+          <h3>Sesli Etkileşim</h3>
+          <p>Asistanla doğal sesli komutlar üzerinden iletişim kurma.</p>
+          <span>VOICE INTERACTION</span>
+        </article>
+        <article class="brand-card">
+          <h3>Dijital Görevler</h3>
+          <p>Desteklenen bilgisayar ve web görevlerine hızlı erişim.</p>
+          <span>SMART TASKS</span>
+        </article>
+        <article class="brand-card">
+          <h3>Uyarlanabilir Asistan</h3>
+          <p>Kullanım senaryolarına göre geliştirilebilir modüler asistan altyapısı.</p>
+          <span>ADAPTIVE ASSISTANT</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="jarvis-live" id="jarvis-live">
+      <p class="eyebrow">JARVIS — LIVE</p>
+      <h2>JARVIS ile Etkileşime Geç</h2>
+      <p class="jarvis-live-intro">
+        JARVIS'i şirket web sitesi içinden kullanabilir veya bağımsız uygulama
+        olarak ayrı bir sekmede açabilirsin.
+      </p>
+      <div class="jarvis-access" style="margin-bottom:24px">
+        <a class="primary-button" href="https://zeydaldev-arch.github.io/zeydrion-jarvis/" target="_blank" rel="noopener noreferrer">Bağımsız Uygulamayı Aç ↗</a>
+      </div>
+      <div class="jarvis-frame-wrap">
+        <iframe
+          class="jarvis-frame"
+          src="https://zeydaldev-arch.github.io/zeydrion-jarvis/"
+          title="JARVIS — ZEYDRION Akıllı Asistan Sistemi"
+          loading="lazy"
+          allow="microphone; clipboard-read; clipboard-write"
+          referrerpolicy="strict-origin-when-cross-origin">
+        </iframe>
+      </div>
+      <p class="jarvis-frame-note">
+        Gömülü ekran açılmazsa “Bağımsız Uygulamayı Aç” bağlantısını kullan.
+        Mikrofon ve diğer tarayıcı özellikleri izinlere ve uygulamanın güvenlik
+        ayarlarına tabidir.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>JARVIS</span>
+    <span>ZEYDRION FORGE ENTERTAINMENT</span>
+    <a href="index.html">Ana Sayfaya Dön</a>
+  </footer>
+</body>
+</html>
